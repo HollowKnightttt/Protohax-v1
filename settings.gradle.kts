@@ -14,6 +14,9 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+dependencies {
+    implementation("org.cloudburstmc:nbt:3.1.0.Final")
+}
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
     repositories {
